@@ -9,4 +9,4 @@ Disallow: /dashboard/
 Disallow: /api/
 
 # Sitemap location
-Sitemap: https://recuperaassistencia.com/sitemap.xml
+Sitemap: https://recuperacelloficial.com.br/sitemap.xml
